@@ -11,3 +11,5 @@ Questo e' un repository Git autonomo dentro Mechloops AIOS.
    tradotti tramite la guida di parita'; non duplicare i workflow locali.
 5. Le regole specifiche di `CLAUDE.md` prevalgono per questo repository;
    le regole di sicurezza e gestione Git del parent restano valide.
+6. All'avvio di ogni lavoro leggi anche `../../context/routing-harness.md`
+   (chi fa cosa) e `../../context/memoria-condivisa.md` (memoria condivisa).
