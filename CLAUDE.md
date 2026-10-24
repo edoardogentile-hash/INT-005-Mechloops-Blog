@@ -1,5 +1,7 @@
 # INT-005 — Mechloops Blog
 
+@STATO.md
+
 Blog pubblico Mechloops costruito con Astro e distribuito sotto
 `https://mechloops.com/blog`.
 
@@ -16,7 +18,7 @@ Questi percorsi formano un unico sito e restano nella repo madre dentro la
 cartella dinamica controllata `codice/`.
 `dist/`, `.astro/` e `node_modules/` sono generati e ignorati.
 
-## Stato editoriale
+## Contenuti editoriali
 
 Il contenuto pubblicato vive in `codice/src/content/blog/`. Ogni articolo deve
 rispettare lo schema in `codice/src/content.config.ts`; le route derivano dallo slug.
@@ -35,5 +37,5 @@ Vercel deve usare `codice` come Root Directory. L'anteprima locale usa
 normalmente la porta 4321. Dopo cambi di percorso o
 configurazione va riavviata e controllata su `/blog/` e su una pagina articolo.
 
-Decisioni durevoli: `LOG-DECISIONI.md`. Stato e prossimi controlli:
-`RIPRESA.md`.
+Decisioni durevoli: `LOG-DECISIONI.md`. Fotografia del progetto: `STATO.md`. Lavoro aperto
+con gli agenti e prossimi controlli: `RIPRESA.md`.
