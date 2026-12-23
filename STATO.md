@@ -2,15 +2,15 @@
 progetto: INT-005-Mechloops-Blog
 fase: in produzione
 tocca_a: Claude
-aggiornato: 15-12-2026 07:45
+aggiornato: 23-12-2026 07:45
 ---
-<!-- Scritto ogni mattina dal flow 022 Storia dei progetti e aggiornato dalla skill punto-ripresa quando salva una ripresa. Le correzioni si dicono a Claude o a Grok. -->
+<!-- Scritto ogni mattina dal flow 002 Storia dei progetti e aggiornato dalla skill punto-ripresa quando salva una ripresa. Le correzioni si dicono a Claude o a Grok. -->
 
 # Stato — INT-005 Mechloops Blog
 
 ## Situazione
 
-Il blog Astro ha una home e un articolo pubblico, la guida sull'AI nelle PMI italiane, sotto la base /blog. Dopo l'audit del 22-08-2026 restano due advisory alte. Per risolverle serve passare da Astro 6 ad Astro 7. Non risultano interventi di codice aperti. La crescita del catalogo va coordinata con il Marketing Center.
+Il blog Astro ha una home e un articolo pubblico, la guida sull'AI nelle PMI italiane, sotto la base /blog. Dopo l'audit del 22-08-2026 restano due advisory alte. Per risolverle serve passare da Astro 6 ad Astro 7. Non risultano interventi di codice aperti. Il 22-12-2026 c'è stata una sessione Codex senza risposta scritta e senza novità per il progetto.
 
 ## Prossimo passo
 
