@@ -2,7 +2,7 @@
 progetto: INT-005-Mechloops-Blog
 fase: in produzione
 tocca_a: Claude
-aggiornato: 23-12-2026 07:45
+aggiornato: 24-12-2026 07:45
 ---
 <!-- Scritto ogni mattina dal flow 002 Storia dei progetti e aggiornato dalla skill punto-ripresa quando salva una ripresa. Le correzioni si dicono a Claude o a Grok. -->
 
@@ -10,7 +10,7 @@ aggiornato: 23-12-2026 07:45
 
 ## Situazione
 
-Il blog Astro ha una home e un articolo pubblico, la guida sull'AI nelle PMI italiane, sotto la base /blog. Dopo l'audit del 22-08-2026 restano due advisory alte. Per risolverle serve passare da Astro 6 ad Astro 7. Non risultano interventi di codice aperti. Il 22-12-2026 c'è stata una sessione Codex senza risposta scritta e senza novità per il progetto.
+Il blog Astro ha una home e un articolo pubblico, la guida sull'AI nelle PMI italiane, sotto la base /blog. Dopo l'audit del 22-08-2026 restano due advisory alte. Per risolverle serve passare da Astro 6 ad Astro 7. Non risultano interventi di codice aperti. La sessione Codex del 23-12-2026 parlava di altro (confronto di film e uso della GPU) e non porta novità per il blog.
 
 ## Prossimo passo
 
